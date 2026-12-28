@@ -20,7 +20,18 @@ I enjoy building applications, exploring data, and learning how AI can be applie
 * Java
 * C++
 * JavaScript
+* TypeScript
+* PHP
 * HTML & CSS
+
+### Web & IoT
+
+* React
+* Next.js
+* Vite
+* Tailwind CSS
+* Node-RED & MQTT
+* ESP32
 
 ### Data & AI
 
@@ -34,11 +45,36 @@ I enjoy building applications, exploring data, and learning how AI can be applie
 ### Database & Tools
 
 * MySQL
+* SQLite & Prisma
 * Git
 * GitHub
 * Object-Oriented Programming (OOP)
 
 ## Featured Projects
+
+### 🌽 [ICARE Cookies Monitoring](https://github.com/IrsyadNabil/icare-cookies-monitoring)
+
+A web app for tracking raw materials, packaging, supplies, and production batches for corn cookie production (ICARE program, BRMP Yogyakarta).
+
+**Focus:** Inventory Management, Batch Tracking, and Web Application
+
+---
+
+### 🖼️ [PIXORA Studio](https://github.com/IrsyadNabil/PIXORA-STUDIO)
+
+A browser-based image processing and computer vision studio for editing, restoration, analysis, and document scanning, with client-side processing.
+
+**Focus:** Next.js, TypeScript, HTML5 Canvas, and Image Processing
+
+---
+
+### 💡 [Smart Daylight Balancing System](https://github.com/IrsyadNabil/Smart-Daylight-Balancing-System)
+
+An IoT dashboard for monitoring and controlling the lighting of two rooms. The frontend runs in demo mode; the backend is not built yet.
+
+**Focus:** React, Vite, Tailwind CSS, WebSocket, and IoT
+
+---
 
 ### 🚧 RoadFix AI
 
@@ -56,9 +92,11 @@ A data science project for analyzing customer behavior and creating customer seg
 
 ---
 
-### 🌐 Web Development Projects
+### 🎵 [Suara.space](https://github.com/IrsyadNabil/Suara.space)
 
-Web-based applications built using HTML, CSS, and JavaScript, focusing on responsive interfaces and practical functionality.
+A web-based music platform for discovering and listening to relaxing music.
+
+**Focus:** HTML, CSS, JavaScript, and PHP
 
 ---
 
