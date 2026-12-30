@@ -6,11 +6,11 @@ I enjoy building applications, exploring data, and learning how AI can be applie
 
 ## About Me
 
-* 🎓 Informatics Engineering Student
-* 💻 Interested in Software Development
-* 🤖 Interested in Machine Learning & Artificial Intelligence
-* 📊 Exploring Data Science and Data Analysis
-* 🚀 Currently building projects to improve my technical and problem-solving skills
+*  Informatics Engineering Student
+*  Interested in Software Development
+*  Interested in Machine Learning & Artificial Intelligence
+*  Exploring Data Science and Data Analysis
+*  Currently building projects to improve my technical and problem-solving skills
 
 ## Tech Stack
 
