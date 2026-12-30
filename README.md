@@ -109,6 +109,7 @@ Java applications developed using Object-Oriented Programming concepts, includin
 * Machine Learning
 * Artificial Intelligence
 * Data Science
+* Daata Analyst
 * Backend Development
 * Software Engineering
 * AI Engineering
